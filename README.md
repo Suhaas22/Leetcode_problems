@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Suhaas22/Leetcode_problems/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Suhaas22/Leetcode_problems/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/Suhaas22/Leetcode_problems/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Suhaas22/Leetcode_problems/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Suhaas22/Leetcode_problems/tree/master/0322-coin-change) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Suhaas22/Leetcode_problems/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Suhaas22/Leetcode_problems/tree/master/0070-climbing-stairs) |
+| [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/Suhaas22/Leetcode_problems/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhaas22/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Suhaas22/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Suhaas22/Leetcode_problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0210-course-schedule-ii) |
+| [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Suhaas22/Leetcode_problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/Suhaas22/Leetcode_problems/tree/master/0322-coin-change) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Suhaas22/Leetcode_problems/tree/master/0449-serialize-and-deserialize-bst) |
@@ -762,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Suhaas22/Leetcode_problems/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/0494-target-sum) |
@@ -776,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Suhaas22/Leetcode_problems/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0518-coin-change-ii) |
 ## Longest Increasing Subsequence
