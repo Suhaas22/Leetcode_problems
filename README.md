@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Suhaas22/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
+| [2256-minimum-average-difference](https://github.com/Suhaas22/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Suhaas22/Leetcode_problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Suhaas22/Leetcode_problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Suhaas22/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Suhaas22/Leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhaas22/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Suhaas22/Leetcode_problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2256-minimum-average-difference](https://github.com/Suhaas22/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 ## Math
 |  |
 | ------- |
