@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
 | [1834-single-threaded-cpu](https://github.com/Suhaas22/Leetcode_problems/tree/master/1834-single-threaded-cpu) |
 | [1929-concatenation-of-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/1929-concatenation-of-array) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Suhaas22/Leetcode_problems/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Suhaas22/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Suhaas22/Leetcode_problems/tree/master/2256-minimum-average-difference) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1463-cherry-pickup-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/1463-cherry-pickup-ii) |
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Suhaas22/Leetcode_problems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Suhaas22/Leetcode_problems/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [3693-climbing-stairs-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/3693-climbing-stairs-ii) |
 ## Stack
 |  |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Suhaas22/Leetcode_problems/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Suhaas22/Leetcode_problems/tree/master/1631-path-with-minimum-effort) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Suhaas22/Leetcode_problems/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Queue
 |  |
 | ------- |
