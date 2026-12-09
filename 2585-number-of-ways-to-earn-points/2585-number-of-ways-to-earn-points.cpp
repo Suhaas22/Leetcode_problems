@@ -38,6 +38,7 @@ public:
         }
 
         vector<vector<int>> dp(m, vector<int>(max_sum + 1, -1));
+        // dp[i][s] = Number of ways to reach target points, starting from question type i, given s marks already accumulated
 
         return solve(0, 0, dp, types, target);
     }
