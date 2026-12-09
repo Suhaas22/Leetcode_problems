@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Suhaas22/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Suhaas22/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Suhaas22/Leetcode_problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Suhaas22/Leetcode_problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Suhaas22/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3693-climbing-stairs-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/3693-climbing-stairs-ii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Suhaas22/Leetcode_problems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Suhaas22/Leetcode_problems/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [3693-climbing-stairs-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/3693-climbing-stairs-ii) |
 ## Stack
 |  |
@@ -796,6 +798,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/1049-last-stone-weight-ii) |
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -850,4 +853,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Suhaas22/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
+## Multiple Knapsack
+|  |
+| ------- |
+| [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 <!---LeetCode Topics End-->
