@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Suhaas22/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Suhaas22/Leetcode_problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2560-house-robber-iv](https://github.com/Suhaas22/Leetcode_problems/tree/master/2560-house-robber-iv) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Suhaas22/Leetcode_problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Suhaas22/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Suhaas22/Leetcode_problems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Suhaas22/Leetcode_problems/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2560-house-robber-iv](https://github.com/Suhaas22/Leetcode_problems/tree/master/2560-house-robber-iv) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Suhaas22/Leetcode_problems/tree/master/2585-number-of-ways-to-earn-points) |
 | [3693-climbing-stairs-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/3693-climbing-stairs-ii) |
 ## Stack
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Suhaas22/Leetcode_problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/Suhaas22/Leetcode_problems/tree/master/0621-task-scheduler) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Suhaas22/Leetcode_problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [2560-house-robber-iv](https://github.com/Suhaas22/Leetcode_problems/tree/master/2560-house-robber-iv) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Suhaas22/Leetcode_problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Matrix
 |  |
@@ -418,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Suhaas22/Leetcode_problems/tree/master/2187-minimum-time-to-complete-trips) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Suhaas22/Leetcode_problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2560-house-robber-iv](https://github.com/Suhaas22/Leetcode_problems/tree/master/2560-house-robber-iv) |
 ## Prefix Sum
 |  |
 | ------- |
