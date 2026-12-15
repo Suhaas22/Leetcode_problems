@@ -20,16 +20,16 @@ public:
                 if(matrix[row][col] <= mid){
                     count += col + 1;
                     row++;
-                } else{
+                } else {
                     col--;
                 }
             }
 
             if(count < k) low = mid + 1;
             else high = mid;
-
         }
 
         return low;
+
     }
 };
