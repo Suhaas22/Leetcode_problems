@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/Suhaas22/Leetcode_problems/tree/master/0981-time-based-key-value-store) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Suhaas22/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/Suhaas22/Leetcode_problems/tree/master/1048-longest-string-chain) |
+| [1079-letter-tile-possibilities](https://github.com/Suhaas22/Leetcode_problems/tree/master/1079-letter-tile-possibilities) |
 | [1143-longest-common-subsequence](https://github.com/Suhaas22/Leetcode_problems/tree/master/1143-longest-common-subsequence) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Suhaas22/Leetcode_problems/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suhaas22/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Suhaas22/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
 | [1048-longest-string-chain](https://github.com/Suhaas22/Leetcode_problems/tree/master/1048-longest-string-chain) |
+| [1079-letter-tile-possibilities](https://github.com/Suhaas22/Leetcode_problems/tree/master/1079-letter-tile-possibilities) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhaas22/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suhaas22/Leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Suhaas22/Leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Suhaas22/Leetcode_problems/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Suhaas22/Leetcode_problems/tree/master/0692-top-k-frequent-words) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Suhaas22/Leetcode_problems/tree/master/0992-subarrays-with-k-different-integers) |
+| [1079-letter-tile-possibilities](https://github.com/Suhaas22/Leetcode_problems/tree/master/1079-letter-tile-possibilities) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Suhaas22/Leetcode_problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Tree
 |  |
@@ -758,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Suhaas22/Leetcode_problems/tree/master/0797-all-paths-from-source-to-target) |
+| [1079-letter-tile-possibilities](https://github.com/Suhaas22/Leetcode_problems/tree/master/1079-letter-tile-possibilities) |
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
 ## Shortest Path
 |  |
