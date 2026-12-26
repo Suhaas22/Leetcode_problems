@@ -480,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Suhaas22/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Suhaas22/Leetcode_problems/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/Suhaas22/Leetcode_problems/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Suhaas22/Leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Suhaas22/Leetcode_problems/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Suhaas22/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
@@ -981,4 +982,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/Suhaas22/Leetcode_problems/tree/master/0980-unique-paths-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Suhaas22/Leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
