@@ -455,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Suhaas22/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Suhaas22/Leetcode_problems/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Suhaas22/Leetcode_problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Suhaas22/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Suhaas22/Leetcode_problems/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Suhaas22/Leetcode_problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -1028,4 +1029,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0979-distribute-coins-in-binary-tree](https://github.com/Suhaas22/Leetcode_problems/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Suhaas22/Leetcode_problems/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Suhaas22/Leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
