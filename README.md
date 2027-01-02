@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Suhaas22/Leetcode_problems/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Suhaas22/Leetcode_problems/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suhaas22/Leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Suhaas22/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1898-maximum-number-of-removable-characters](https://github.com/Suhaas22/Leetcode_problems/tree/master/1898-maximum-number-of-removable-characters) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/Suhaas22/Leetcode_problems/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhaas22/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suhaas22/Leetcode_problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Suhaas22/Leetcode_problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Suhaas22/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Suhaas22/Leetcode_problems/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
