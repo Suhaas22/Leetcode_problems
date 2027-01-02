@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/1470-shuffle-the-array) |
 | [1631-path-with-minimum-effort](https://github.com/Suhaas22/Leetcode_problems/tree/master/1631-path-with-minimum-effort) |
 | [1774-closest-dessert-cost](https://github.com/Suhaas22/Leetcode_problems/tree/master/1774-closest-dessert-cost) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/Suhaas22/Leetcode_problems/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1834-single-threaded-cpu](https://github.com/Suhaas22/Leetcode_problems/tree/master/1834-single-threaded-cpu) |
 | [1898-maximum-number-of-removable-characters](https://github.com/Suhaas22/Leetcode_problems/tree/master/1898-maximum-number-of-removable-characters) |
 | [1929-concatenation-of-array](https://github.com/Suhaas22/Leetcode_problems/tree/master/1929-concatenation-of-array) |
